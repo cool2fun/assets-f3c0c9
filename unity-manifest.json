@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "game": "backrooms-2d",
+  "generatedAt": "2026-07-13T15:28:10.591Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/2-4-23.data": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 60954854,
+      "sha256": "9a4106eed6042b0e4430e551faa68a343e28001dd9a6a5965dc4ab8f9e38b431",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-9a4106eed6042b0e/part-000.bin",
+          "size": 19922944,
+          "sha256": "f3d57f063692f46a8d6f933e97427fd43e9593732cec8bb409ab900f2505bea7"
+        },
+        {
+          "path": "_unity_chunks/data-9a4106eed6042b0e/part-001.bin",
+          "size": 19922944,
+          "sha256": "ed6e803c3a1205e48880a7b342dee839e1d85065f5459eb6290cdd039bc1856b"
+        },
+        {
+          "path": "_unity_chunks/data-9a4106eed6042b0e/part-002.bin",
+          "size": 19922944,
+          "sha256": "7f5f4ece37c3bbbee3490210991a3341d725da5faffecf95e8e52d6490e54193"
+        },
+        {
+          "path": "_unity_chunks/data-9a4106eed6042b0e/part-003.bin",
+          "size": 1186022,
+          "sha256": "168e6d6d3e29e983825f2ebc2f0ff9b91908b12adfcb2a7159551b633cd2517c"
+        }
+      ]
+    },
+    "Build/2-4-23.wasm": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 28608731,
+      "sha256": "5cb53f64ace412d042fbfb9a28aa7810f7ffb68f1fbb64820e2d8ca7b5ccc79e",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-5cb53f64ace412d0/part-000.bin",
+          "size": 19922944,
+          "sha256": "5da12b285820bfe40c91724f6b19fd2137ef36b90c1961c0a7e21f0158c5cd2f"
+        },
+        {
+          "path": "_unity_chunks/wasm-5cb53f64ace412d0/part-001.bin",
+          "size": 8685787,
+          "sha256": "452769e5d8fa9dc513e608610fab7db1830bdaea9dcf6181548af86e26bf1bd9"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "assets": {
+    "Build/2-4-23.data": [
+      "Build/split/data.part00",
+      "Build/split/data.part01",
+      "Build/split/data.part02",
+      "Build/split/data.part03"
+    ],
+    "Build/2-4-23.wasm": [
+      "Build/split/wasm.part00",
+      "Build/split/wasm.part01"
+    ]
+  }
+}
